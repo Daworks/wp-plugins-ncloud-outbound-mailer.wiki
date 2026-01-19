@@ -1,7 +1,7 @@
 # Ncloud Outbound Mailer for WordPress
 
 [![WordPress Plugin](https://img.shields.io/badge/WordPress.org-Plugin-blue.svg)](https://wordpress.org/plugins/ncloud-outbound-mailer/)
-[![License: GPL v2](https://img.shields.io/badge/License-GPL%20v2-blue.svg)](https://www.gnu.org/licenses/gpl-2.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Ncloud Cloud Outbound Mailer API를 통해 WordPress 이메일을 발송하는 플러그인입니다.
 
@@ -75,6 +75,6 @@ WordPress 관리자 > **설정 > Ncloud Mailer**에서 API 인증키와 발신�
 
 ## 라이선스
 
-GPL v2 or later
+MIT License
 
-Copyright (c) 2024 Design Arete. All rights reserved.
+Copyright (c) 2024 Design Arete.
